@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anything-md"
+version = "0.1.0"
+description = "Local PDF and image extraction with traceable Markdown output"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pypdfium2>=4.30,<6", "Pillow>=10"]
+
+[project.scripts]
+anything-md = "anything_md.cli:main"
+
