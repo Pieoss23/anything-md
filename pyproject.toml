@@ -10,6 +10,10 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["pypdfium2>=4.30,<6", "Pillow>=10"]
 
+[project.optional-dependencies]
+audio = ["faster-whisper>=1.1,<2", "av>=11,<17"]
+metrics = ["tiktoken>=0.7,<1"]
+
 [project.scripts]
 anything-md = "anything_md.cli:main"
 
